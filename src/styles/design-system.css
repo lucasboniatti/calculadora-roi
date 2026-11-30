@@ -171,6 +171,9 @@
 
 /* ── Dark mode ─────────────────────────────────────────────────────────── */
 [data-theme="dark"] {
+  --wrap-recompra-bg:   #21262D;
+  --wrap-indicacoes-bg: #21262D;
+
   --bg:            #0D1117;
   --bg-subtle:     #161B22;
   --bg-muted:      #1C2230;
